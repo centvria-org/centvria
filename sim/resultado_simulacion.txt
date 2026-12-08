@@ -1,0 +1,75 @@
+OK   1er halving ≈ 50M  -> 49,999,999.983552
+OK   2da era ≈ 25M  -> 24,999,999.991776
+OK   1 minuto = 23,78234398  -> 23.78234398
+OK   1 min después del halving = 11,89117199  -> 11.89117199
+OK   emisión total nunca supera 99.999.999 (100M - pre-mine)  -> 99,999,999.000000
+OK   año en que se llega al tope  -> año 107
+OK   emisión acumulada sin stakers (10 días)  -> 342,465.753312
+OK   primer staker recibe lo acumulado  -> 342,465.753312
+OK   reparto proporcional 1:3  -> Ana=8,561.6438 Beto=25,684.9315
+OK   un día de emisión ≈ 34.246,575  -> 34,246.575331
+OK   invariante supply [staking]  -> supply=376713.3286432 wallets=376313.3286432 staked=400.0
+OK   totalStaked coincide [staking]
+OK   emisión contabilizada [staking]  -> diferencia (polvo de redondeo) = 0 wei
+OK   tope 100M [staking]  -> 376713.3286432
+OK   mismo día = un solo depósito  -> [[31784, 30000000000000000000]]
+OK   Juan: 2 depósitos (año 0 y año 30)  -> [[31784, 30000000000000000000]]
+OK   FIFO: le quedan 30 CTA del año 30  -> [[31784, 30000000000000000000]]
+OK   envío a uno mismo reinicia el reloj  -> [[93104, 10000000000000000000]]
+OK   Beto sigue teniendo 10 CTA  -> 10.0
+OK   invariante supply [FIFO]  -> supply=10.0 wallets=10.0 staked=0.0
+OK   totalStaked coincide [FIFO]
+OK   emisión contabilizada [FIFO]  -> diferencia (polvo de redondeo) = 0 wei
+OK   tope 100M [FIFO]  -> 10.0
+OK   los 30 CTA de Juan se quemaron  -> 0.0
+OK   día 36.499: Juan todavía tiene 1.825
+OK   día 36.500: se quema
+OK   cantidad quemada incluye los 1.825 de Juan  -> 34,247.5753
+OK   re-minado total ≈ lo quemado  -> quemado=99,999,997.987850 re-minado=99,999,997.987850
+OK   después de 5 años la tasa de re-minado vuelve a 0  -> 0
+OK   invariante supply [re-minado]  -> supply=0.0 wallets=0.0 staked=0.0
+OK   totalStaked coincide [re-minado]
+OK   emisión contabilizada [re-minado]  -> diferencia (polvo de redondeo) = 0 wei
+OK   tope 100M [re-minado]  -> 0.0
+OK   stake de Ana vencido: sale del total en staking
+OK   recompensas de Ana perdidas van a re-minado automáticamente  -> 99,965,750.41 CTA
+OK   Ana no cobra nada
+OK   Ana no puede retirar el stake quemado
+OK   invariante supply [stake vencido]  -> supply=0.0 wallets=0.0 staked=0.0
+OK   totalStaked coincide [stake vencido]
+OK   emisión contabilizada [stake vencido]  -> diferencia (polvo de redondeo) = 10119156 wei
+OK   tope 100M [stake vencido]  -> 0.0
+OK   invariante supply [aleatorio paso 0]  -> supply=34247.5753312 wallets=32246.5753312 staked=2001.0
+OK   totalStaked coincide [aleatorio paso 0]
+OK   emisión contabilizada [aleatorio paso 0]  -> diferencia (polvo de redondeo) = 20649 wei
+OK   tope 100M [aleatorio paso 0]  -> 34247.5753312
+OK   invariante supply [aleatorio paso 500]  -> supply=52905713.48890281 wallets=17309039.120293178 staked=35596674.36860963
+OK   totalStaked coincide [aleatorio paso 500]
+OK   emisión contabilizada [aleatorio paso 500]  -> diferencia (polvo de redondeo) = 156867017413 wei
+OK   tope 100M [aleatorio paso 500]  -> 52905713.48890281
+OK   invariante supply [aleatorio paso 1000]  -> supply=53042174.879875466 wallets=26664068.910732865 staked=26378105.969142605
+OK   totalStaked coincide [aleatorio paso 1000]
+OK   emisión contabilizada [aleatorio paso 1000]  -> diferencia (polvo de redondeo) = 383239910397 wei
+OK   tope 100M [aleatorio paso 1000]  -> 53042174.879875466
+OK   invariante supply [aleatorio paso 1500]  -> supply=99999999.99999948 wallets=37902231.254444875 staked=62097768.745554596
+OK   totalStaked coincide [aleatorio paso 1500]
+OK   emisión contabilizada [aleatorio paso 1500]  -> diferencia (polvo de redondeo) = 522877915944 wei
+OK   tope 100M [aleatorio paso 1500]  -> 99999999.99999948
+OK   invariante supply [aleatorio paso 2000]  -> supply=99999999.99999948 wallets=30220324.643946357 staked=69779675.35605313
+OK   totalStaked coincide [aleatorio paso 2000]
+OK   emisión contabilizada [aleatorio paso 2000]  -> diferencia (polvo de redondeo) = 522877915944 wei
+OK   tope 100M [aleatorio paso 2000]  -> 99999999.99999948
+OK   invariante supply [aleatorio paso 2500]  -> supply=99999999.99999948 wallets=28682892.51060492 staked=71317107.48939456
+OK   totalStaked coincide [aleatorio paso 2500]
+OK   emisión contabilizada [aleatorio paso 2500]  -> diferencia (polvo de redondeo) = 522877915944 wei
+OK   tope 100M [aleatorio paso 2500]  -> 99999999.99999948
+OK   invariante supply [aleatorio final]  -> supply=99999999.99999948 wallets=15154359.491298646 staked=84845640.50870083
+OK   totalStaked coincide [aleatorio final]
+OK   emisión contabilizada [aleatorio final]  -> diferencia (polvo de redondeo) = 522877915944 wei
+OK   tope 100M [aleatorio final]  -> 99999999.99999948
+OK   wallet dormida se quemó
+OK   stake dormido se quemó y sus recompensas se re-emitieron  -> 46,957,742.63 CTA
+OK   hubo quemas y re-minado en la simulación
+OK   simulación aleatoria  -> 249 años, supply=100,000,000.00, quemado=3,000.00, re-minado=46,960,742.63
+
+73/73 verificaciones correctas
