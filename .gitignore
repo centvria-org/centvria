@@ -1,0 +1,6 @@
+out/
+cache/
+lib/
+__pycache__/
+*.pyc
+.env
